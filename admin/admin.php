@@ -124,7 +124,7 @@ class wpda_duplicate_post_admin_panel{
 							</td>
 						</tr>
 						<tr>
-							<td>Title sufix (prefix is the custom text after the title)</td>
+							<td>Title sufix (sufix is the custom text after the title)</td>
 							<td>
 								<input type="text" id="title_sufix" value="<?php echo $this->parametrs["title_sufix"]; ?>" >
 							</td>
