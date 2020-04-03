@@ -279,7 +279,13 @@ class wpda_duplicate_post_admin_panel{
 						'site_url'		=>	'http://wpdevart.com/wordpress-booking-calendar-plugin/',
 						'title'			=>	'WordPress Booking Calendar',
 						'description'	=>	'WordPress Booking Calendar plugin is an awesome tool to create a booking system for your website. Create booking calendars in a few minutes.'
-						),	
+						),
+			'Pricing Table'=>array(
+						'image_url'		=>	wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/Pricing-table.png',
+						'site_url'		=>	'https://wpdevart.com/wordpress-pricing-table-plugin/',
+						'title'			=>	'WordPress Pricing Table',
+						'description'	=>	'WordPress Pricing Table plugin is a nice tool for creating beautiful pricing tables. Use WpDevArt pricing table themes and create tables just in a few minutes.'
+						),							
 			'youtube'=>array(
 						'image_url'		=>	wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/youtube.png',
 						'site_url'		=>	'http://wpdevart.com/wordpress-youtube-embed-plugin',
