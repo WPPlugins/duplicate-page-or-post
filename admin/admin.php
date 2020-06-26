@@ -38,12 +38,18 @@ class wpda_duplicate_post_admin_panel{
 	}
 	//conect admin menu
 	public function create_admin_menu(){
+		global $submenu;
 		/* conect admin pages to wordpress core*/
 		$main_page=add_menu_page( "Duplicate Post", "Duplicate Post", 'manage_options', "wpda_duplicate_post_menu", array($this, 'options_page'));
 		add_submenu_page( "wpda_duplicate_post_menu", "Duplicate Post", "Duplicate Post", 'manage_options',"wpda_duplicate_post_menu",array($this, 'options_page'));		
 		add_submenu_page( "wpda_duplicate_post_menu", "Featured Plugins", "Featured Plugins", 'manage_options',"wpda_duplicate_post_feature_plugin",array($this, 'featured_plugins'));
 		/*for including page styles and scripts*/
-		add_action('admin_print_styles-' .$main_page, array($this,'create_option_page_style_js'));		
+		add_action('admin_print_styles-' .$main_page, array($this,'create_option_page_style_js'));	
+		
+		if(isset($submenu['wpda_duplicate_post_menu']))
+			add_submenu_page( 'wpda_duplicate_post_menu', "Support or Any Ideas?", "<span style='color:#00ff66' >Support or Any Ideas?</span>", 'manage_options',"wpdevart_comingsoon_any_ideas",array($this, 'any_ideas'),155);
+		if(isset($submenu['wpda_duplicate_post_menu']))
+			$submenu['wpda_duplicate_post_menu'][2][2]=wpdevart_duplicate_post_support_url;	
 	}
 	private function initial_standart_parametrs(){
 		$this->parametrs["title_prefix"]="";

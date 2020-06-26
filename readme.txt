@@ -3,8 +3,8 @@ Contributors: wpdevart
 Donate link: https://wpdevart.com/
 Tags: duplicate page, duplicate post, clone, clone page, clone post
 Requires at least: 3.4.0
-Tested up to: 5.4
-Stable tag: 1.0.2
+Tested up to: 5.4.2
+Stable tag: 1.0.3
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -86,3 +86,7 @@ Unfortunately, at this moment there isn't such functionality, but we will try to
 = 1.0.2 =
 
 *  Added featured plugin.
+
+= 1.0.3 =
+
+*  Added support URL in the admin menu.
