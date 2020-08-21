@@ -108,8 +108,7 @@ class wpda_duplicate_post_admin_panel{
 					
 				</span>
 				<span class="title_parametrs_group">Duplicate Page or Post Settings</span>
-				<span class="enabled_or_disabled_parametr"></span>
-				<span class="open_or_closed"></span>         
+				<span class="enabled_or_disabled_parametr"></span>        
 			</div>
 			<div class="inside_information_div" style="display: block;">
 				<table id="wpdevart_parametrs_table" class="wp-list-table widefat fixed posts section_parametrs_table"> 
