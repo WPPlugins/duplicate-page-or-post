@@ -7,6 +7,8 @@ class wpda_duplicate_post_admin_panel{
 		$this->admin_filters();		
 	}
 
+	/*###################### Admin filters function ##################*/	
+		
 	private function admin_filters(){
 		//hook for admin menu
 		add_action( 'admin_menu', array($this,'create_admin_menu') );
@@ -51,6 +53,9 @@ class wpda_duplicate_post_admin_panel{
 		if(isset($submenu['wpda_duplicate_post_menu']))
 			$submenu['wpda_duplicate_post_menu'][2][2]=wpdevart_duplicate_post_support_url;	
 	}
+	
+	    /*###################### Standard parameters function ##################*/	
+		
 	private function initial_standart_parametrs(){
 		$this->parametrs["title_prefix"]="";
 		$this->parametrs["copy_title"]="1";
@@ -612,6 +617,9 @@ class wpda_duplicate_post_admin_panel{
 			$old_id_to_new_id[$comment->comment_ID] = $new_comment_id;
 		}
 	}
+	
+	    /*###################### Categories duplicate function ##################*/	
+	
 	private function duplicate_categories($original_post,$new_post){
 		if(!$this->parametrs["copy_categories"]=="1"){
 			return 1;
