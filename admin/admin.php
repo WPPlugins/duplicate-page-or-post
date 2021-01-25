@@ -81,6 +81,9 @@ class wpda_duplicate_post_admin_panel{
 			}
 		}
 	}
+	
+    /*###################### Database function ##################*/		
+	
 	public function save_in_db(){
 		if(check_ajax_referer("wpdevart_duplicate_post_parametrs_save_in_db","wpdevart_duplicate_post_save_paramas_nonce",false)){
 			wp_die('Security error.');
