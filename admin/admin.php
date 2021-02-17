@@ -19,6 +19,9 @@ class wpda_duplicate_post_admin_panel{
 		add_filter('page_row_actions', array($this,'duplicate_post_page_link'),10,2);
 		add_action('admin_action_wpdevart_duplicate_post_page',array($this,"duplicate_post_or_page"));
 	}
+	
+	/*###################### URL function ##################*/	
+	
 	public function duplicate_post_page_link($actions, $post){
 		if ( $post->post_type == "post" || $post->post_type == "page" ) {
 			$url = admin_url( 'admin.php' );	 
@@ -106,6 +109,8 @@ class wpda_duplicate_post_admin_panel{
 		wp_enqueue_script('wpdevart_duplicate_post_admin_menu_js',wpda_duplicate_post_plugin_url.'admin/js/duplicate_post_menu.js');
 		wp_localize_script( 'wpdevart_duplicate_post_admin_menu_js', 'wpdevart_js_object', array( 'ajax_url' => admin_url( 'admin-ajax.php' ), 'we_value' => 1234 ) );		
 	}
+
+	/*###################### Options page function ##################*/	
 	
 	public function options_page(){
 		?>
