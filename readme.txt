@@ -3,8 +3,8 @@ Contributors: wpdevart
 Donate link: https://wpdevart.com/
 Tags: duplicate page, duplicate post, clone, clone page, clone post
 Requires at least: 3.4.0
-Tested up to: 5.6.1
-Stable tag: 1.0.7
+Tested up to: 5.6.2
+Stable tag: 1.0.8
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -106,3 +106,7 @@ Unfortunately, at this moment there isn't such functionality, but we will try to
 = 1.0.7 =
 
 *  Added function descriptions.
+
+= 1.0.8 =
+
+*  Changed featured images icons
