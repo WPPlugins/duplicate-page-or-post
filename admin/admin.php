@@ -329,7 +329,7 @@ class wpda_duplicate_post_admin_panel{
 						'description'	=>	'WordPress Lightbox Popup is an high customizable and responsive plugin for displaying images and videos in popup.'
 						),
 			'facebook'=>array(
-						'image_url'		=>	wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/facebook.jpg',
+						'image_url'		=>	wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/facebook.png',
 						'site_url'		=>	'http://wpdevart.com/wordpress-facebook-like-box-plugin',
 						'title'			=>	'Social Like Box',
 						'description'	=>	'Facebook like box plugin will help you to display Facebook like box on your wesite, just add Facebook Like box widget to sidebar or insert it into posts/pages and use it.'
