@@ -281,7 +281,7 @@ class wpda_duplicate_post_admin_panel{
 						'description'	=>	'Gallery plugin is an useful tool that will help you to create Galleries and Albums. Try our nice Gallery views and awesome animations.'
 						),		
 			'coming_soon'=>array(
-						'image_url'		=>	wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/coming_soon.jpg',
+						'image_url'		=>	wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/coming_soon.png',
 						'site_url'		=>	'http://wpdevart.com/wordpress-coming-soon-plugin/',
 						'title'			=>	'Coming soon and Maintenance mode',
 						'description'	=>	'Coming soon and Maintenance mode plugin is an awesome tool to show your visitors that you are working on your website to make it better.'
