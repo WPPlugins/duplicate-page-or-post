@@ -133,7 +133,7 @@ class wpda_duplicate_post_admin_panel{
 							</td>
 						</tr>
 						<tr>
-							<td>Copy title from duplicated page/post?</td>
+							<td>Copy title from the duplicated page/post?</td>
 							<td>
 								<select id="copy_title">
 									<option <?php selected($this->parametrs["copy_title"],"1"); ?> value="1">Yes</option>
@@ -148,7 +148,7 @@ class wpda_duplicate_post_admin_panel{
 							</td>
 						</tr>
 						<tr>
-							<td>Copy Content from duplicated page/post?</td>
+							<td>Copy Content from the duplicated page/post?</td>
 							<td>
 								<select id="copy_content">
 									<option <?php selected($this->parametrs["copy_content"],"1"); ?> value="1">Yes</option>
@@ -157,7 +157,7 @@ class wpda_duplicate_post_admin_panel{
 							</td>
 						</tr>
 						<tr>
-							<td>Copy Excerpt from duplicated page/post?</td>
+							<td>Copy Excerpt from the duplicated page/post?</td>
 							<td>
 								<select id="copy_excerpt">
 									<option <?php selected($this->parametrs["copy_excerpt"],"1"); ?> value="1">Yes</option>
@@ -167,7 +167,7 @@ class wpda_duplicate_post_admin_panel{
 						</tr>
 						
 						<tr>
-							<td>Copy Date from duplicated page/post?</td>
+							<td>Copy Date from the duplicated page/post?</td>
 							<td>
 								<select id="copy_date">
 									<option <?php selected($this->parametrs["copy_date"],"1"); ?> value="1">Yes</option>
@@ -176,7 +176,7 @@ class wpda_duplicate_post_admin_panel{
 							</td>
 						</tr>
 						<tr>
-							<td>Copy Status from duplicated page/post?</td>
+							<td>Copy Status from the duplicated page/post?</td>
 							<td>
 								<select id="copy_status">
 									<option <?php selected($this->parametrs["copy_status"],"1"); ?> value="1">Yes</option>
@@ -185,7 +185,7 @@ class wpda_duplicate_post_admin_panel{
 							</td>
 						</tr>
 						<tr>
-							<td>Copy Featured Image from duplicated page/post?</td>
+							<td>Copy Featured Image from the duplicated page/post?</td>
 							<td>
 								<select id="copy_featured_image">
 									<option <?php selected($this->parametrs["copy_featured_image"],"1"); ?> value="1">Yes</option>
@@ -194,7 +194,7 @@ class wpda_duplicate_post_admin_panel{
 							</td>
 						</tr>
 						<tr>
-							<td>Copy Template from duplicated page/post?</td>
+							<td>Copy Template from the duplicated page/post?</td>
 							<td>
 								<select id="copy_template">
 									<option <?php selected($this->parametrs["copy_template"],"1"); ?> value="1">Yes</option>
@@ -203,7 +203,7 @@ class wpda_duplicate_post_admin_panel{
 							</td>
 						</tr>
 						<tr>
-							<td>Copy Format from duplicated page/post?</td>
+							<td>Copy Format from the duplicated page/post?</td>
 							<td>
 								<select id="copy_format">
 									<option <?php selected($this->parametrs["copy_format"],"1"); ?> value="1">Yes</option>
@@ -212,7 +212,7 @@ class wpda_duplicate_post_admin_panel{
 							</td>
 						</tr>
 						<tr>
-							<td>Copy Author(page/post author) from duplicated page/post?</td>
+							<td>Copy Author(page/post author) from the duplicated page/post?</td>
 							<td>
 								<select id="copy_author">
 									<option <?php selected($this->parametrs["copy_author"],"1"); ?> value="1">Yes</option>
@@ -221,7 +221,7 @@ class wpda_duplicate_post_admin_panel{
 							</td>
 						</tr>
 						<tr>
-							<td>Copy Password(page/post password) from duplicated page/post?</td>
+							<td>Copy Password(page/post password) from the duplicated page/post?</td>
 							<td>
 								<select id="copy_password">
 									<option <?php selected($this->parametrs["copy_password"],"1"); ?> value="1">Yes</option>
@@ -230,7 +230,7 @@ class wpda_duplicate_post_admin_panel{
 							</td>
 						</tr>
 						<tr>
-							<td>Copy Comments from duplicated page/post?</td>
+							<td>Copy Comments from the duplicated page/post?</td>
 							<td>
 								<select id="copy_comments">
 									<option <?php selected($this->parametrs["copy_comments"],"1"); ?> value="1">Yes</option>
@@ -239,7 +239,7 @@ class wpda_duplicate_post_admin_panel{
 							</td>
 						</tr>
 						<tr>
-							<td>Copy Categories from duplicated page/post?</td>
+							<td>Copy Categories from the duplicated page/post?</td>
 							<td>
 								<select id="copy_categories">
 									<option <?php selected($this->parametrs["copy_categories"],"1"); ?> value="1">Yes</option>
@@ -248,7 +248,7 @@ class wpda_duplicate_post_admin_panel{
 							</td>
 						</tr>
 						<tr>
-							<td>Copy Tags from duplicated page/post?</td>
+							<td>Copy Tags from the duplicated page/post?</td>
 							<td>
 								<select id="copy_tags">
 									<option <?php selected($this->parametrs["copy_tags"],"1"); ?> value="1">Yes</option>
@@ -276,25 +276,25 @@ class wpda_duplicate_post_admin_panel{
 		$plugins_array=array(
 			'gallery_album'=>array(
 						'image_url'		=>	wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/gallery-album-icon.png',
-						'site_url'		=>	'http://wpdevart.com/wordpress-gallery-plugin',
+						'site_url'		=>	'https://wpdevart.com/wordpress-gallery-plugin',
 						'title'			=>	'WordPress Gallery plugin',
 						'description'	=>	'Gallery plugin is an useful tool that will help you to create Galleries and Albums. Try our nice Gallery views and awesome animations.'
 						),		
 			'coming_soon'=>array(
 						'image_url'		=>	wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/coming_soon.png',
-						'site_url'		=>	'http://wpdevart.com/wordpress-coming-soon-plugin/',
+						'site_url'		=>	'https://wpdevart.com/wordpress-coming-soon-plugin/',
 						'title'			=>	'Coming soon and Maintenance mode',
 						'description'	=>	'Coming soon and Maintenance mode plugin is an awesome tool to show your visitors that you are working on your website to make it better.'
 						),
 			'Contact forms'=>array(
 						'image_url'		=>	wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/contact_forms.png',
-						'site_url'		=>	'http://wpdevart.com/wordpress-contact-form-plugin/',
+						'site_url'		=>	'https://wpdevart.com/wordpress-contact-form-plugin/',
 						'title'			=>	'Contact Form Builder',
 						'description'	=>	'Contact Form Builder plugin is an handy tool for creating different types of contact forms on your WordPress websites.'
 						),	
 			'Booking Calendar'=>array(
 						'image_url'		=>	wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/Booking_calendar_featured.png',
-						'site_url'		=>	'http://wpdevart.com/wordpress-booking-calendar-plugin/',
+						'site_url'		=>	'https://wpdevart.com/wordpress-booking-calendar-plugin/',
 						'title'			=>	'WordPress Booking Calendar',
 						'description'	=>	'WordPress Booking Calendar plugin is an awesome tool to create a booking system for your website. Create booking calendars in a few minutes.'
 						),
@@ -306,37 +306,37 @@ class wpda_duplicate_post_admin_panel{
 						),							
 			'youtube'=>array(
 						'image_url'		=>	wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/youtube.png',
-						'site_url'		=>	'http://wpdevart.com/wordpress-youtube-embed-plugin',
+						'site_url'		=>	'https://wpdevart.com/wordpress-youtube-embed-plugin',
 						'title'			=>	'WordPress YouTube Embed',
 						'description'	=>	'YouTube Embed plugin is an convenient tool for adding videos to your website. Use YouTube Embed plugin for adding YouTube videos in posts/pages, widgets.'
 						),
             'facebook-comments'=>array(
 						'image_url'		=>	wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/facebook-comments-icon.png',
-						'site_url'		=>	'http://wpdevart.com/wordpress-facebook-comments-plugin/',
+						'site_url'		=>	'https://wpdevart.com/wordpress-facebook-comments-plugin/',
 						'title'			=>	'Wpdevart Social comments',
 						'description'	=>	'WordPress Facebook comments plugin will help you to display Facebook Comments on your website. You can use Facebook Comments on your pages/posts.'
 						),						
 			'countdown'=>array(
 						'image_url'		=>	wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/countdown.jpg',
-						'site_url'		=>	'http://wpdevart.com/wordpress-countdown-plugin/',
+						'site_url'		=>	'https://wpdevart.com/wordpress-countdown-plugin/',
 						'title'			=>	'WordPress Countdown plugin',
 						'description'	=>	'WordPress Countdown plugin is an nice tool for creating countdown timers for your website posts/pages and widgets.'
 						),
 			'lightbox'=>array(
 						'image_url'		=>	wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/lightbox.png',
-						'site_url'		=>	'http://wpdevart.com/wordpress-lightbox-plugin',
+						'site_url'		=>	'https://wpdevart.com/wordpress-lightbox-plugin',
 						'title'			=>	'WordPress Lightbox plugin',
 						'description'	=>	'WordPress Lightbox Popup is an high customizable and responsive plugin for displaying images and videos in popup.'
 						),
 			'facebook'=>array(
 						'image_url'		=>	wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/facebook.png',
-						'site_url'		=>	'http://wpdevart.com/wordpress-facebook-like-box-plugin',
+						'site_url'		=>	'https://wpdevart.com/wordpress-facebook-like-box-plugin',
 						'title'			=>	'Social Like Box',
 						'description'	=>	'Facebook like box plugin will help you to display Facebook like box on your wesite, just add Facebook Like box widget to sidebar or insert it into posts/pages and use it.'
 						),
 			'poll'=>array(
 						'image_url'		=>	wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/poll.png',
-						'site_url'		=>	'http://wpdevart.com/wordpress-polls-plugin',
+						'site_url'		=>	'https://wpdevart.com/wordpress-polls-plugin',
 						'title'			=>	'WordPress Polls system',
 						'description'	=>	'WordPress Polls system is an handy tool for creating polls and survey forms for your visitors. You can use our polls on widgets, posts and pages.'
 						),
