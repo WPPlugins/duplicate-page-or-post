@@ -303,7 +303,13 @@ class wpda_duplicate_post_admin_panel{
 						'site_url'		=>	'https://wpdevart.com/wordpress-pricing-table-plugin/',
 						'title'			=>	__( 'WordPress Pricing Table', 'wpda_duplicate' ),
 						'description'	=>	__( 'WordPress Pricing Table plugin is a nice tool for creating beautiful pricing tables. Use WpDevArt pricing table themes and create tables just in a few minutes.', 'wpda_duplicate' )
-						),							
+						),	
+			'chart'=>array(
+						'image_url'		=>	wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/chart-featured.png',
+						'site_url'		=>	'https://wpdevart.com/wordpress-organization-chart-plugin/',
+						'title'			=>	__( 'WordPress Organization Chart', 'wpda_duplicate' ),
+						'description'	=>	__( 'WordPress organization chart plugin is a great tool for adding organizational charts to your WordPress websites.', 'wpda_duplicate' )
+						),						
 			'youtube'=>array(
 						'image_url'		=>	wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/youtube.png',
 						'site_url'		=>	'https://wpdevart.com/wordpress-youtube-embed-plugin',
