@@ -340,6 +340,12 @@ class wpda_duplicate_post_admin_panel{
 						'title'			=>	__( 'Social Like Box', 'wpda_duplicate' ),
 						'description'	=>	__( 'Facebook like box plugin will help you to display Facebook like box on your wesite, just add Facebook Like box widget to sidebar or insert it into posts/pages and use it.', 'wpda_duplicate' )
 						),
+			'vertical_menu'=>array(
+						'image_url'		=>	wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/vertical-menu.png',
+						'site_url'		=>	'https://wpdevart.com/wordpress-vertical-menu-plugin/',
+						'title'			=>	__( 'WordPress Vertical Menu', 'wpda_duplicate' ),
+						'description'	=>	__( 'WordPress Vertical Menu is a handy tool for adding nice vertical menus. You can add icons for your website vertical menus using our plugin.', 'wpda_duplicate' )
+						),						
 			'poll'=>array(
 						'image_url'		=>	wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/poll.png',
 						'site_url'		=>	'https://wpdevart.com/wordpress-polls-plugin',
