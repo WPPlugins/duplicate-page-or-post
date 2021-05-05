@@ -286,6 +286,12 @@ class wpda_duplicate_post_admin_panel{
 						'title'			=>	__( 'Coming soon and Maintenance mode', 'wpda_duplicate' ),
 						'description'	=>	__( 'Coming soon and Maintenance mode plugin is an awesome tool to show your visitors that you are working on your website to make it better.', 'wpda_duplicate' )
 						),
+			'countdown-extended'=>array(
+						'image_url'		=>	wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/countdown-extended.png',
+						'site_url'		=>	'https://wpdevart.com/wordpress-countdown-extended-version',
+						'title'			=>	__( 'WordPress Countdown Extended', 'wpda_duplicate' ),
+						'description'	=>	__( 'Countdown extended is a fresh and extended version of the countdown timer. You can easily create and add countdown timers to your website.', 'wpda_duplicate' )
+						),						
 			'Contact forms'=>array(
 						'image_url'		=>	wpda_duplicate_post_plugin_url.'admin/images/featured_plugins/contact_forms.png',
 						'site_url'		=>	'https://wpdevart.com/wordpress-contact-form-plugin/',
