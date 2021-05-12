@@ -4,7 +4,7 @@ Donate link: https://wpdevart.com/
 Tags: duplicate page, duplicate post, clone, clone page, clone post
 Requires at least: 3.4.0
 Tested up to: 5.7.1
-Stable tag: 1.1.8
+Stable tag: 1.1.9
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -148,5 +148,9 @@ Unfortunately, at this moment there isn't such functionality, but we will try to
 *  Added new language.
 
 = 1.1.8 =
+
+*  Countdown Extended added to the featured plugins list.
+
+= 1.1.9 =
 
 *  Countdown Extended added to the featured plugins list.
