@@ -4,7 +4,7 @@ Donate link: https://wpdevart.com/
 Tags: duplicate page, duplicate post, clone, clone page, clone post
 Requires at least: 3.4.0
 Tested up to: 5.7.2
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -24,13 +24,13 @@ https://www.youtube.com/watch?v=MI5Tn-0lTns
 
 That is why having the ability to duplicate content in WordPress is very useful. Similarly, for recordings, you may also need to work on old drafts and records added on the website. You can simply go into editing it and start working on the recording. However, such a solution is not always suitable. For example, another author may work on it.
 
-There are many options that you can set for duplicating recordings using our plugin. For example, you can set prefix or sufix for copied pages. Or you can clone only the content or title. 
+There are many options that you can set for duplicating recordings using our plugin. For example, you can set prefix or suffix for copied pages. Or you can clone only the content or title. 
 
 ###  Here is the options list of our plugin
 
 *   **Title prefix (prefix is the custom text before the title)**
 *   **Copy title**
-*   **Title sufix (sufix is the custom text after the title)**
+*   **Title suffix (suffix is the custom text after the title)**
 *   **Copy Content**
 *   **Copy Excerpt**
 *   **Copy Date**
@@ -158,3 +158,7 @@ Unfortunately, at this moment there isn't such functionality, but we will try to
 = 1.2.0 =
 
 *  Added new icons for featured plugins - gallery and lightbox.
+
+= 1.2.1 =
+
+*  Added admin menu page new design.

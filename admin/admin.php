@@ -142,7 +142,7 @@ class wpda_duplicate_post_admin_panel{
 							</td>
 						</tr>
 						<tr>
-							<td><?php echo __( 'Title sufix (sufix is the custom text after the title)', 'wpda_duplicate' ); ?></td>
+							<td><?php echo __( 'Title suffix (suffix is the custom text after the title)', 'wpda_duplicate' ); ?></td>
 							<td>
 								<input type="text" id="title_sufix" value="<?php echo $this->parametrs["title_sufix"]; ?>" >
 							</td>
@@ -394,19 +394,19 @@ class wpda_duplicate_post_admin_panel{
 			margin: 0 auto;
 		}
 		.blue_button{
-			display: inline-block;
-			font-size: 15px;
-			text-decoration: none;
-			border-radius: 5px;
-			color: #ffffff;
-			font-weight: 400;
-			opacity: 1;
-			-webkit-transition: opacity 0.3s;
-			-moz-transition: opacity 0.3s;
-			transition: opacity 0.3s;
-			background-image: linear-gradient(141deg, #32d6db, #00a0d2);
-			padding: 10px 22px;
-			text-transform: uppercase;
+    display: inline-block;
+    font-size: 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    color: #ffffff;
+    font-weight: 400;
+    opacity: 1;
+    -webkit-transition: opacity 0.3s;
+    -moz-transition: opacity 0.3s;
+    transition: opacity 0.3s;
+    background-color: #7052fb;
+    padding: 10px 22px;
+    text-transform: uppercase;
 		}
 		.blue_button:hover,
 		.blue_button:focus {
@@ -424,15 +424,15 @@ class wpda_duplicate_post_admin_panel{
 
 		}
 		.featured_plugin_title{
-			color: #0073aa;
-			font-size: 18px;
-			display: inline-block;
+	color: #7052fb;
+	font-size: 18px;
+	display: inline-block;
 		}
 		.featured_plugin_title a{
-			text-decoration:none;
-			font-size: 19px;
-			line-height: 22px;
-			color: #00a0d2;
+	text-decoration:none;
+	font-size: 19px;
+    line-height: 22px;
+	color: #7052fb;
 					
 		}
 		.featured_plugin_title h4{
