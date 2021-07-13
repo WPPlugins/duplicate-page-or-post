@@ -4,7 +4,7 @@ Donate link: https://wpdevart.com/
 Tags: duplicate page, duplicate post, clone, clone page, clone post
 Requires at least: 3.4.0
 Tested up to: 5.7.2
-Stable tag: 1.2.7
+Stable tag: 1.2.8
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -186,3 +186,7 @@ Unfortunately, at this moment there isn't such functionality, but we will try to
 = 1.2.7 =
 
 *  New language added - Finnish.
+
+= 1.2.8 =
+
+*  New language added - Portuguese.
