@@ -482,7 +482,7 @@ class wpda_duplicate_post_admin_panel{
 
         </style>
       
-		<h1>Featured Plugins</h1>
+		<h1 style="text-align: center;font-size: 50px;font-weight: 700;color: #2b2350;margin: 20px auto 25px;line-height: 1.2;">Featured Plugins</h1>
 		<?php foreach($plugins_array as $key=>$plugin) { ?>
 		<div class="featured_plugin_main">
 			<div class="featured_plugin_image"><a target="_blank" href="<?php echo $plugin['site_url'] ?>"><img src="<?php echo $plugin['image_url'] ?>"></a></div>

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pricing Table\n"
 "POT-Creation-Date: 2021-03-31 14:11+0400\n"
-"PO-Revision-Date: 2021-06-15 18:22+0400\n"
+"PO-Revision-Date: 2021-07-27 15:14+0400\n"
 "Last-Translator: \n"
 "Language-Team: ru_RU\n"
 "Language: ru\n"
@@ -133,47 +133,58 @@ msgstr "Einstellungen speichern"
 
 #: admin/admin.php:280
 msgid "WordPress Gallery plugin"
-msgstr ""
+msgstr "WordPress Galerie Plugin"
 
 #: admin/admin.php:281
 msgid ""
 "Gallery plugin is an useful tool that will help you to create Galleries and "
 "Albums. Try our nice Gallery views and awesome animations."
 msgstr ""
+"Das Galerie-Plugin ist ein nützliches Tool, mit dem Sie Galerien und Alben "
+"erstellen können. Probieren Sie unsere schönen Galerieansichten und tollen "
+"Animationen aus."
 
 #: admin/admin.php:286
 msgid "Coming soon and Maintenance mode"
-msgstr ""
+msgstr "Demnächst und Wartungsmodus"
 
 #: admin/admin.php:287
 msgid ""
 "Coming soon and Maintenance mode plugin is an awesome tool to show your "
 "visitors that you are working on your website to make it better."
 msgstr ""
+"In Kürze verfügbar und das Wartungsmodus-Plugin ist ein großartiges Tool, um "
+"Ihren Besuchern zu zeigen, dass Sie an Ihrer Website arbeiten, um sie zu "
+"verbessern."
 
 #: admin/admin.php:292
 msgid "Contact Form Builder"
-msgstr ""
+msgstr "Kontaktformular Builder"
 
 #: admin/admin.php:293
 msgid ""
 "Contact Form Builder plugin is an handy tool for creating different types of "
 "contact forms on your WordPress websites."
 msgstr ""
+"Das Contact Form Builder-Plugin ist ein praktisches Tool zum Erstellen "
+"verschiedener Arten von Kontaktformularen auf Ihren WordPress-Websites."
 
 #: admin/admin.php:298
 msgid "WordPress Booking Calendar"
-msgstr ""
+msgstr "WordPress Buchungskalender"
 
 #: admin/admin.php:299
 msgid ""
 "WordPress Booking Calendar plugin is an awesome tool to create a booking "
 "system for your website. Create booking calendars in a few minutes."
 msgstr ""
+"Das WordPress-Buchungskalender-Plugin ist ein großartiges Tool, um ein "
+"Buchungssystem für Ihre Website zu erstellen. Erstellen Sie Buchungskalender "
+"in wenigen Minuten."
 
 #: admin/admin.php:304
 msgid "WordPress Pricing Table"
-msgstr ""
+msgstr "WordPress-Preistabelle"
 
 #: admin/admin.php:305
 msgid ""
@@ -181,10 +192,13 @@ msgid ""
 "tables. Use WpDevArt pricing table themes and create tables just in a few "
 "minutes."
 msgstr ""
+"Das WordPress Pricing Table Plugin ist ein nettes Tool zum Erstellen schöner "
+"Preistabellen. Verwenden Sie WpDevArt-Preistabellenthemen und erstellen Sie "
+"Tabellen in wenigen Minuten."
 
 #: admin/admin.php:310
 msgid "WordPress YouTube Embed"
-msgstr ""
+msgstr "WordPress-YouTube-Einbettung"
 
 #: admin/admin.php:311
 msgid ""
@@ -192,40 +206,50 @@ msgid ""
 "website. Use YouTube Embed plugin for adding YouTube videos in posts/pages, "
 "widgets."
 msgstr ""
+"Das YouTube Embed-Plugin ist ein praktisches Tool zum Hinzufügen von Videos "
+"zu Ihrer Website. Verwenden Sie das YouTube Embed-Plugin, um YouTube-Videos "
+"in Beiträgen/Seiten und Widgets hinzuzufügen."
 
 #: admin/admin.php:316
 msgid "Wpdevart Social comments"
-msgstr ""
+msgstr "Wpdevart Social-Kommentare"
 
 #: admin/admin.php:317
 msgid ""
 "WordPress Facebook comments plugin will help you to display Facebook "
 "Comments on your website. You can use Facebook Comments on your pages/posts."
 msgstr ""
+"Das WordPress-Plugin für Facebook-Kommentare hilft Ihnen, Facebook-"
+"Kommentare auf Ihrer Website anzuzeigen. Sie können Facebook-Kommentare auf "
+"Ihren Seiten/Beiträgen verwenden."
 
 #: admin/admin.php:322
 msgid "WordPress Countdown plugin"
-msgstr ""
+msgstr "WordPress Countdown Plugin"
 
 #: admin/admin.php:323
 msgid ""
 "WordPress Countdown plugin is an nice tool for creating countdown timers for "
 "your website posts/pages and widgets."
 msgstr ""
+"Das WordPress Countdown-Plugin ist ein nettes Tool zum Erstellen von "
+"Countdown-Timern für Ihre Website-Posts / -Seiten und -Widgets."
 
 #: admin/admin.php:328
 msgid "WordPress Lightbox plugin"
-msgstr ""
+msgstr "WordPress Lightbox Plugin"
 
 #: admin/admin.php:329
 msgid ""
 "WordPress Lightbox Popup is an high customizable and responsive plugin for "
 "displaying images and videos in popup."
 msgstr ""
+"WordPress Lightbox Popup ist ein hochgradig anpassbares und "
+"reaktionsschnelles Plugin zum Anzeigen von Bildern und Videos in Popups."
 
 #: admin/admin.php:334
 msgid "Social Like Box"
-msgstr ""
+msgstr "Social Like Box"
 
 #: admin/admin.php:335
 msgid ""
@@ -233,20 +257,27 @@ msgid ""
 "wesite, just add Facebook Like box widget to sidebar or insert it into posts/"
 "pages and use it."
 msgstr ""
+"Das Facebook Like Box Plugin hilft Ihnen, Facebook Like Box auf Ihrer "
+"Website anzuzeigen. Fügen Sie einfach das Facebook Like Box Widget zur "
+"Seitenleiste hinzu oder fügen Sie es in Beiträge/Seiten ein und verwenden "
+"Sie es."
 
 #: admin/admin.php:340
 msgid "WordPress Polls system"
-msgstr ""
+msgstr "WordPress-Umfragesystem"
 
 #: admin/admin.php:341
 msgid ""
 "WordPress Polls system is an handy tool for creating polls and survey forms "
 "for your visitors. You can use our polls on widgets, posts and pages."
 msgstr ""
+"Das WordPress-Umfragesystem ist ein praktisches Tool zum Erstellen von "
+"Umfragen und Umfrageformularen für Ihre Besucher. Sie können unsere Umfragen "
+"zu Widgets, Beiträgen und Seiten verwenden."
 
 #: admin/admin.php:474
 msgid "Check The Plugin"
-msgstr ""
+msgstr "Überprüfen Sie das Plugin"
 
 #: admin/admin.php:491
 msgid "not detected post"
