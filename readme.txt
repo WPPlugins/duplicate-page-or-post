@@ -4,7 +4,7 @@ Donate link: https://wpdevart.com/
 Tags: duplicate page, duplicate post, clone, clone page, clone post
 Requires at least: 3.4.0
 Tested up to: 5.8
-Stable tag: 1.3.3
+Stable tag: 1.3.4
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -210,3 +210,7 @@ Unfortunately, at this moment there isn't such functionality, but we will try to
 = 1.3.3 =
 
 *  New icon design added for a featured plugin.
+
+= 1.3.4 =
+
+*  Added a new language - Kazakh.
