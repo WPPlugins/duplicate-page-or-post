@@ -91,7 +91,9 @@ class wpda_duplicate_post_admin_panel{
 		if(check_ajax_referer("wpdevart_duplicate_post_parametrs_save_in_db","wpdevart_duplicate_post_save_paramas_nonce",false)){
 			wp_die(__( 'Security error.', 'wpda_duplicate' ));
 		}
-		
+        if(!current_user_can( 'edit_posts' )){
+            wp_die(__( 'Security error.', 'wpda_duplicate' ));
+        }
 		foreach($this->parametrs as $key => $value){
 			if(isset($_POST[$key])){
 				$this->parametrs[$key]=sanitize_text_field($_POST[$key]);
