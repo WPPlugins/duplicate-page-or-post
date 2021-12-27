@@ -49,8 +49,7 @@ class wpda_duplicate_post_admin_panel{
 		add_submenu_page( 'wpda_duplicate_post_menu', __( 'Duplicate Post', 'wpda_duplicate' ), __( 'Duplicate Post', 'wpda_duplicate' ), 'manage_options','wpda_duplicate_post_menu',array($this, 'options_page'));		
 		add_submenu_page( 'wpda_duplicate_post_menu', __( 'Featured Plugins', 'wpda_duplicate' ), __( 'Featured Plugins', 'wpda_duplicate' ), 'manage_options', 'wpda_duplicate_post_feature_plugin',array($this, 'featured_plugins'));
 		/*for including page styles and scripts*/
-		add_action('admin_print_styles-' .$main_page, array($this,'create_option_page_style_js'));	
-		
+		add_action('admin_print_styles-' .$main_page, array($this,'create_option_page_style_js'));		
 		if(isset($submenu['wpda_duplicate_post_menu']))
 			add_submenu_page( 'wpda_duplicate_post_menu', __( 'Support or Any Ideas?', 'wpda_duplicate' ), '<span style="color:#00ff66" >'.__( 'Support or Any Ideas?', 'wpda_duplicate' ).'</span>', 'manage_options',"wpdevart_comingsoon_any_ideas",array($this, 'any_ideas'),155);
 		if(isset($submenu['wpda_duplicate_post_menu']))
@@ -131,7 +130,7 @@ class wpda_duplicate_post_admin_panel{
 						<tr>
 							<td><?php echo __( 'Title prefix (prefix is the custom text before the title)', 'wpda_duplicate' ); ?></td>
 							<td>
-								<input type="text" id="title_prefix" value="<?php echo $this->parametrs["title_prefix"]; ?>" >
+								<input type="text" id="title_prefix" value="<?php echo stripslashes(esc_attr($this->parametrs["title_prefix"])); ?>" >
 							</td>
 						</tr>
 						<tr>
@@ -146,7 +145,7 @@ class wpda_duplicate_post_admin_panel{
 						<tr>
 							<td><?php echo __( 'Title suffix (suffix is the custom text after the title)', 'wpda_duplicate' ); ?></td>
 							<td>
-								<input type="text" id="title_sufix" value="<?php echo $this->parametrs["title_sufix"]; ?>" >
+								<input type="text" id="title_sufix" value="<?php echo stripslashes(esc_attr($this->parametrs["title_sufix"])); ?>" >
 							</td>
 						</tr>
 						<tr>
@@ -487,11 +486,11 @@ class wpda_duplicate_post_admin_panel{
 		<h1 style="text-align: center;font-size: 50px;font-weight: 700;color: #2b2350;margin: 20px auto 25px;line-height: 1.2;">Featured Plugins</h1>
 		<?php foreach($plugins_array as $key=>$plugin) { ?>
 		<div class="featured_plugin_main">
-			<div class="featured_plugin_image"><a target="_blank" href="<?php echo $plugin['site_url'] ?>"><img src="<?php echo $plugin['image_url'] ?>"></a></div>
+			<div class="featured_plugin_image"><a target="_blank" href="<?php echo esc_url($plugin['site_url']); ?>"><img src="<?php echo esc_url($plugin['image_url']); ?>"></a></div>
 			<div class="featured_plugin_information">
-				<div class="featured_plugin_title"><h4><a target="_blank" href="<?php echo $plugin['site_url'] ?>"><?php echo $plugin['title'] ?></a></h4></div>
+				<div class="featured_plugin_title"><h4><a target="_blank" href="<?php echo esc_url($plugin['site_url']) ?>"><?php echo esc_attr($plugin['title']); ?></a></h4></div>
 				<p class="featured_plugin_description"><?php echo $plugin['description'] ?></p>
-				<a target="_blank" href="<?php echo $plugin['site_url'] ?>" class="blue_button"><?php echo __( 'Check The Plugin', 'wpda_duplicate' ); ?></a>
+				<a target="_blank" href="<?php echo esc_url($plugin['site_url']); ?>" class="blue_button"><?php echo __( 'Check The Plugin', 'wpda_duplicate' ); ?></a>
 			</div>
 			<div style="clear:both"></div>                
 		</div>
