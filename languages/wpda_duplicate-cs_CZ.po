@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Pricing Table\n"
 "POT-Creation-Date: 2021-03-31 14:11+0400\n"
-"PO-Revision-Date: 2021-09-14 13:24+0400\n"
+"PO-Revision-Date: 2022-01-05 19:30+0400\n"
 "Last-Translator: \n"
 "Language-Team: ru_RU\n"
 "Language: ru\n"
@@ -128,47 +128,55 @@ msgstr "Uložit nastavení"
 
 #: admin/admin.php:280
 msgid "WordPress Gallery plugin"
-msgstr ""
+msgstr "Plugin galerie WordPress"
 
 #: admin/admin.php:281
 msgid ""
 "Gallery plugin is an useful tool that will help you to create Galleries and "
 "Albums. Try our nice Gallery views and awesome animations."
 msgstr ""
+"Galerie plugin je užitečný nástroj, který vám pomůže vytvářet galerie a alba. "
+"Vyzkoušejte naše pěkné pohledy do galerie a úžasné animace."
 
 #: admin/admin.php:286
 msgid "Coming soon and Maintenance mode"
-msgstr ""
+msgstr "Již brzy a údržba střídmé animace."
 
 #: admin/admin.php:287
 msgid ""
 "Coming soon and Maintenance mode plugin is an awesome tool to show your visitors "
 "that you are working on your website to make it better."
 msgstr ""
+"Již brzy a plugin pro režim údržby je úžasný nástroj, který vašim návštěvníkům "
+"ukáže, že na svém webu pracujete a zlepšujete jej."
 
 #: admin/admin.php:292
 msgid "Contact Form Builder"
-msgstr ""
+msgstr "Tvůrce kontaktních formulářů"
 
 #: admin/admin.php:293
 msgid ""
 "Contact Form Builder plugin is an handy tool for creating different types of "
 "contact forms on your WordPress websites."
 msgstr ""
+"Plugin Contact Form Builder je praktický nástroj pro vytváření různých typů "
+"kontaktních formulářů na vašich webech WordPress."
 
 #: admin/admin.php:298
 msgid "WordPress Booking Calendar"
-msgstr ""
+msgstr "WordPress rezervační kalendář"
 
 #: admin/admin.php:299
 msgid ""
 "WordPress Booking Calendar plugin is an awesome tool to create a booking system "
 "for your website. Create booking calendars in a few minutes."
 msgstr ""
+"Plugin WordPress Booking Calendar je úžasný nástroj pro vytvoření rezervačního "
+"systému pro váš web. Vytvořte si rezervační kalendář během několika minut."
 
 #: admin/admin.php:304
 msgid "WordPress Pricing Table"
-msgstr ""
+msgstr "Tabulka cen WordPress"
 
 #: admin/admin.php:305
 msgid ""
@@ -176,50 +184,63 @@ msgid ""
 "tables. Use WpDevArt pricing table themes and create tables just in a few "
 "minutes."
 msgstr ""
+"Plugin WordPress Pricing Table je pěkný nástroj pro vytváření krásných cenových "
+"tabulek. Použijte motivy cenových tabulek WpDevArt a vytvořte tabulky během "
+"několika minut."
 
 #: admin/admin.php:310
 msgid "WordPress YouTube Embed"
-msgstr ""
+msgstr "WordPress YouTube Embed"
 
 #: admin/admin.php:311
 msgid ""
 "YouTube Embed plugin is an convenient tool for adding videos to your website. "
 "Use YouTube Embed plugin for adding YouTube videos in posts/pages, widgets."
 msgstr ""
+"Plugin YouTube Embed je praktický nástroj pro přidávání videí na váš web. "
+"Použijte YouTube Embed plugin pro přidávání YouTube videí do příspěvků/stránek, "
+"widgetů."
 
 #: admin/admin.php:316
 msgid "Wpdevart Social comments"
-msgstr ""
+msgstr "Wpdevart Sociální komentáře"
 
 #: admin/admin.php:317
 msgid ""
 "WordPress Facebook comments plugin will help you to display Facebook Comments on "
 "your website. You can use Facebook Comments on your pages/posts."
 msgstr ""
+"WordPress plugin pro komentáře na Facebooku vám pomůže zobrazit komentáře na "
+"Facebooku na vašem webu. Na svých stránkách/příspěvcích můžete použít Facebook "
+"Comments."
 
 #: admin/admin.php:322
 msgid "WordPress Countdown plugin"
-msgstr ""
+msgstr "Plugin WordPress Countdown"
 
 #: admin/admin.php:323
 msgid ""
 "WordPress Countdown plugin is an nice tool for creating countdown timers for "
 "your website posts/pages and widgets."
 msgstr ""
+"Plugin WordPress Countdown je pěkný nástroj pro vytváření odpočítávacích "
+"časovačů pro vaše webové příspěvky/stránky a widgety."
 
 #: admin/admin.php:328
 msgid "WordPress Lightbox plugin"
-msgstr ""
+msgstr "Plugin WordPress Lightbox"
 
 #: admin/admin.php:329
 msgid ""
 "WordPress Lightbox Popup is an high customizable and responsive plugin for "
 "displaying images and videos in popup."
 msgstr ""
+"WordPress Lightbox Popup je vysoce přizpůsobitelný a citlivý plugin pro "
+"zobrazování obrázků a videí ve vyskakovacích oknech."
 
 #: admin/admin.php:334
 msgid "Social Like Box"
-msgstr ""
+msgstr "Social Like Box"
 
 #: admin/admin.php:335
 msgid ""
@@ -227,20 +248,26 @@ msgid ""
 "wesite, just add Facebook Like box widget to sidebar or insert it into posts/"
 "pages and use it."
 msgstr ""
+"Plugin Facebook like box vám pomůže zobrazit Facebook like box na vašem webu, "
+"stačí přidat widget Facebook Like box na postranní panel nebo jej vložit do "
+"příspěvků/stránek a použít."
 
 #: admin/admin.php:340
 msgid "WordPress Polls system"
-msgstr ""
+msgstr "Hlasovací systém WordPress"
 
 #: admin/admin.php:341
 msgid ""
 "WordPress Polls system is an handy tool for creating polls and survey forms for "
 "your visitors. You can use our polls on widgets, posts and pages."
 msgstr ""
+"Systém WordPress Polls je praktický nástroj pro vytváření anket a dotazníkových "
+"formulářů pro vaše návštěvníky. Můžete použít naše ankety o widgetech, "
+"příspěvcích a stránkách."
 
 #: admin/admin.php:474
 msgid "Check The Plugin"
-msgstr ""
+msgstr "Zkontrolujte Plugin"
 
 #: admin/admin.php:491
 msgid "not detected post"
